@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="DriveLine Meisterservice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111F"/>
+      <stop offset=".55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="18%" r="55%">
+      <stop offset="0" stop-color="#2563EB" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <g opacity=".16" stroke="#E2E8F0" stroke-width="2">
+    <path d="M110 130 H1490"/><path d="M110 230 H1490"/><path d="M110 330 H1490"/><path d="M110 430 H1490"/>
+    <path d="M170 80 V820"/><path d="M330 80 V820"/><path d="M490 80 V820"/><path d="M650 80 V820"/><path d="M810 80 V820"/><path d="M970 80 V820"/><path d="M1130 80 V820"/><path d="M1290 80 V820"/><path d="M1450 80 V820"/>
+  </g>
+  <g>
+        <path d="M300 585 C345 485 410 430 520 430 H790 C895 430 960 490 1010 585" fill="none" stroke="#2563EB" stroke-width="38" stroke-linecap="round"/>
+        <path d="M260 585 H1050 C1100 585 1140 625 1140 675 V735 C1140 785 1100 825 1050 825 H940 M455 825 H320 C270 825 230 785 230 735 V675 C230 625 240 585 260 585 Z" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+        <circle cx="470" cy="825" r="78" fill="#08111F" stroke="#F97316" stroke-width="24"/>
+        <circle cx="925" cy="825" r="78" fill="#08111F" stroke="#F97316" stroke-width="24"/>
+        <rect x="1120" y="345" width="230" height="285" rx="40" fill="#08111F" stroke="#2563EB" stroke-width="14"/>
+        <path d="M1180 420 H1290 M1180 475 H1265 M1180 530 H1310" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+        </g>
+  <rect x="120" y="765" width="1360" height="145" rx="42" fill="#F8FAFC"/>
+  <text x="800" y="822" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="950" fill="#08111F">DriveLine Meisterservice</text>
+  <text x="800" y="872" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="750" fill="#64748B">KFZ Werkstatt Premium Website Demo</text>
+</svg>
